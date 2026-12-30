@@ -1,4 +1,4 @@
-from stats_tool import mean, median, variance, std_dev, min_max, correlation
+from stats_tools import mean, median, variance, std_dev, min_max, correlation
 from ml_tools import min_max_scale
 from ml_tools import min_max_scale, standardize
 from ml_tools import min_max_scale, standardize, train_test_split
@@ -65,7 +65,7 @@ for row in rows:
     for column in numeric_columns:
         row[column] = float(row[column])
 
-from stats_tool import mean, median, std_dev, min_max
+from stats_tools import mean, median, std_dev, min_max
 print("\nSTATISTICS TABLE")
 print("-" * 75)
 print(f"{'Column':<15} {'Mean':<10} {'Median':<10} {'Std Dev':<10} {'Min':<10} {'Max':<10}")

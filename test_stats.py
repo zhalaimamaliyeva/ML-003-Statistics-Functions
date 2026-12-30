@@ -1,4 +1,4 @@
-from stats_tool import mean, median, variance, std_dev, min_max, correlation
+from stats_tools import mean, median, variance, std_dev, min_max, correlation
 from ml_tools import min_max_scale, standardize, train_test_split, accuracy
 import statistics
 

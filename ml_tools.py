@@ -25,7 +25,7 @@ def min_max_scale(values):
 
     return scaled_values
 
-from stats_tool import mean, std_dev
+from stats_tools import mean, std_dev
 
 
 def standardize(values):
